@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<text x="16" y="22" font-size="6" fill="#213b34" text-anchor="start" font-family="Microsoft YaHei,sans-serif">四弧地占板  /  读数尺寸对照</text>
+<text x="16" y="33" font-size="3.55" fill="#213b34" text-anchor="start" font-family="Microsoft YaHei,sans-serif">按 A4 纸 100% 打印，关闭适合页面。先核对下方标尺，再从 40 cm 处辨认。</text>
+<text x="73" y="49" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">V7 透光孔</text>
+<text x="121" y="49" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">V8 透光孔</text>
+<text x="169" y="49" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">V8 面罩目标</text>
+<text x="30" y="68" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">第 I 宫</text>
+<text x="30" y="74" font-size="3.5" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">2112</text>
+<rect x="62.0" y="56.5" width="22" height="25" fill="black"/>
+<circle cx="69.5000" cy="61.5000" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="61.5000" r="0.1650" fill="white"/>
+<circle cx="73.0000" cy="66.5000" r="0.1650" fill="white"/>
+<circle cx="73.0000" cy="71.5000" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="76.5000" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="76.5000" r="0.1650" fill="white"/>
+<rect x="110.0" y="56.5" width="22" height="25" fill="black"/>
+<circle cx="117.5000" cy="62.8000" r="0.5500" fill="white"/>
+<circle cx="124.5000" cy="60.2000" r="0.5500" fill="white"/>
+<circle cx="121.0000" cy="66.5000" r="0.5500" fill="white"/>
+<circle cx="121.0000" cy="71.5000" r="0.5500" fill="white"/>
+<circle cx="117.5000" cy="77.8000" r="0.5500" fill="white"/>
+<circle cx="124.5000" cy="75.2000" r="0.5500" fill="white"/>
+<rect x="158.0" y="56.5" width="22" height="25" fill="black"/>
+<circle cx="165.5000" cy="61.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="61.5000" r="1.3000" fill="white"/>
+<circle cx="169.0000" cy="66.5000" r="1.3000" fill="white"/>
+<circle cx="169.0000" cy="71.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="76.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="76.5000" r="1.3000" fill="white"/>
+<text x="30" y="101" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">第 IX 宫</text>
+<text x="30" y="107" font-size="3.5" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">2212</text>
+<rect x="62.0" y="89.5" width="22" height="25" fill="black"/>
+<circle cx="69.5000" cy="94.7600" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="94.7600" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="99.2400" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="99.2400" r="0.1650" fill="white"/>
+<circle cx="73.0000" cy="104.2400" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="109.7600" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="109.7600" r="0.1650" fill="white"/>
+<rect x="110.0" y="89.5" width="22" height="25" fill="black"/>
+<circle cx="117.5000" cy="96.2000" r="0.3200" fill="white"/>
+<circle cx="124.5000" cy="94.8400" r="0.3200" fill="white"/>
+<circle cx="117.5000" cy="99.1600" r="0.3200" fill="white"/>
+<circle cx="124.5000" cy="97.8000" r="0.3200" fill="white"/>
+<circle cx="121.0000" cy="103.4800" r="0.3200" fill="white"/>
+<circle cx="117.5000" cy="111.2000" r="0.3200" fill="white"/>
+<circle cx="124.5000" cy="109.8400" r="0.3200" fill="white"/>
+<rect x="158.0" y="89.5" width="22" height="25" fill="black"/>
+<circle cx="165.5000" cy="94.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="94.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="99.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="99.5000" r="1.3000" fill="white"/>
+<circle cx="169.0000" cy="104.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="109.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="109.5000" r="1.3000" fill="white"/>
+<text x="30" y="134" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">第 XV 宫</text>
+<text x="30" y="140" font-size="3.5" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">1212</text>
+<rect x="62.0" y="122.5" width="22" height="25" fill="black"/>
+<circle cx="73.0000" cy="127.2400" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="133.8000" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="133.8000" r="0.1650" fill="white"/>
+<circle cx="73.0000" cy="138.8000" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="142.2400" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="142.2400" r="0.1650" fill="white"/>
+<rect x="110.0" y="122.5" width="22" height="25" fill="black"/>
+<circle cx="121.0000" cy="127.2400" r="0.1650" fill="white"/>
+<circle cx="117.5000" cy="133.8000" r="0.1650" fill="white"/>
+<circle cx="124.5000" cy="133.8000" r="0.1650" fill="white"/>
+<circle cx="121.0000" cy="138.8000" r="0.1650" fill="white"/>
+<circle cx="117.5000" cy="142.2400" r="0.1650" fill="white"/>
+<circle cx="124.5000" cy="142.2400" r="0.1650" fill="white"/>
+<rect x="158.0" y="122.5" width="22" height="25" fill="black"/>
+<circle cx="169.0000" cy="127.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="132.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="132.5000" r="1.3000" fill="white"/>
+<circle cx="169.0000" cy="137.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="142.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="142.5000" r="1.3000" fill="white"/>
+<text x="30" y="167" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">第 XVI 宫</text>
+<text x="30" y="173" font-size="3.5" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">1122</text>
+<rect x="62.0" y="155.5" width="22" height="25" fill="black"/>
+<circle cx="73.0000" cy="160.2400" r="0.1650" fill="white"/>
+<circle cx="73.0000" cy="166.2800" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="171.2800" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="171.2800" r="0.1650" fill="white"/>
+<circle cx="69.5000" cy="175.2400" r="0.1650" fill="white"/>
+<circle cx="76.5000" cy="175.2400" r="0.1650" fill="white"/>
+<rect x="110.0" y="155.5" width="22" height="25" fill="black"/>
+<circle cx="121.0000" cy="160.2400" r="0.1650" fill="white"/>
+<circle cx="121.0000" cy="167.0075" r="0.2100" fill="white"/>
+<circle cx="117.5000" cy="172.3425" r="0.2100" fill="white"/>
+<circle cx="124.5000" cy="171.6725" r="0.2100" fill="white"/>
+<circle cx="117.5000" cy="175.3325" r="0.2100" fill="white"/>
+<circle cx="124.5000" cy="174.6625" r="0.2100" fill="white"/>
+<rect x="158.0" y="155.5" width="22" height="25" fill="black"/>
+<circle cx="169.0000" cy="160.5000" r="1.3000" fill="white"/>
+<circle cx="169.0000" cy="165.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="170.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="170.5000" r="1.3000" fill="white"/>
+<circle cx="165.5000" cy="175.5000" r="1.3000" fill="white"/>
+<circle cx="172.5000" cy="175.5000" r="1.3000" fill="white"/>
+<text x="30" y="200" font-size="4" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">合卦器</text>
+<text x="30" y="206" font-size="3.5" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">1212</text>
+<rect x="62.0" y="188.5" width="22" height="25" fill="black"/>
+<circle cx="73.0000" cy="197.5400" r="0.3400" fill="white"/>
+<circle cx="74.3781" cy="199.6164" r="0.3400" fill="white"/>
+<circle cx="71.6219" cy="199.6164" r="0.3400" fill="white"/>
+<circle cx="73.0000" cy="202.4600" r="0.3400" fill="white"/>
+<circle cx="73.8339" cy="204.5063" r="0.3400" fill="white"/>
+<circle cx="72.1661" cy="204.5063" r="0.3400" fill="white"/>
+<rect x="110.0" y="188.5" width="22" height="25" fill="black"/>
+<circle cx="121.0000" cy="197.5500" r="0.4700" fill="white"/>
+<circle cx="119.0944" cy="200.1293" r="0.4700" fill="white"/>
+<circle cx="122.9056" cy="200.1293" r="0.4700" fill="white"/>
+<circle cx="121.0000" cy="201.7500" r="0.4700" fill="white"/>
+<circle cx="118.5644" cy="204.2957" r="0.4700" fill="white"/>
+<circle cx="123.4356" cy="204.2957" r="0.4700" fill="white"/>
+<rect x="158.0" y="188.5" width="22" height="25" fill="black"/>
+<circle cx="169.0000" cy="196.9500" r="0.5800" fill="white"/>
+<circle cx="166.5000" cy="199.5340" r="0.9400" fill="white"/>
+<circle cx="171.5000" cy="199.5340" r="0.9400" fill="white"/>
+<circle cx="169.0000" cy="202.3500" r="0.8200" fill="white"/>
+<circle cx="166.5000" cy="204.8900" r="0.9400" fill="white"/>
+<circle cx="171.5000" cy="204.8900" r="0.9400" fill="white"/>
+<path d="M18 232h100m-100 -3v6m100 -6v6" fill="none" stroke="#142e25" stroke-width=".25"/>
+<text x="68" y="242" font-size="3.5" fill="#213b34" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">100 mm</text>
+<text x="16" y="254" font-size="3.4" fill="#213b34" text-anchor="start" font-family="Microsoft YaHei,sans-serif">最右列表示磨砂面罩开口的设计大小。纸上白点无法模拟实际背光亮度。</text>
+<text x="16" y="262" font-size="3.4" fill="#213b34" text-anchor="start" font-family="Microsoft YaHei,sans-serif">第 XV 宫是弱光对照。请另做透光小样，检查换用散射材料后是否仍能辨读。</text>
+<text x="16" y="278" font-size="3.65" fill="#213b34" text-anchor="start" font-family="Microsoft YaHei,sans-serif">主板点窗直径 2.6 mm  ·  双点中心距 7 mm  ·  合卦器双点中心距 5 mm</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="84mm" viewBox="0 0 140 84">
+<text x="70" y="6" font-size="3.2" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">透明片试样  /  白色透光，黑色遮光</text>
+<rect x="12.8" y="13.5" width="10.4" height="21" fill="black"/>
+<circle cx="14.5000" cy="17.8000" r="0.5500" fill="white"/>
+<circle cx="21.5000" cy="15.2000" r="0.5500" fill="white"/>
+<circle cx="18.0000" cy="21.5000" r="0.5500" fill="white"/>
+<circle cx="18.0000" cy="26.5000" r="0.5500" fill="white"/>
+<circle cx="14.5000" cy="32.8000" r="0.5500" fill="white"/>
+<circle cx="21.5000" cy="30.2000" r="0.5500" fill="white"/>
+<text x="18" y="40" font-size="3" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">I</text>
+<rect x="12.8" y="45.5" width="10.4" height="21" fill="black"/>
+<circle cx="14.5000" cy="48.5000" r="1.3000" fill="white"/>
+<circle cx="21.5000" cy="48.5000" r="1.3000" fill="white"/>
+<circle cx="18.0000" cy="53.5000" r="1.3000" fill="white"/>
+<circle cx="18.0000" cy="58.5000" r="1.3000" fill="white"/>
+<circle cx="14.5000" cy="63.5000" r="1.3000" fill="white"/>
+<circle cx="21.5000" cy="63.5000" r="1.3000" fill="white"/>
+<rect x="38.8" y="13.5" width="10.4" height="21" fill="black"/>
+<circle cx="40.5000" cy="18.2000" r="0.3200" fill="white"/>
+<circle cx="47.5000" cy="16.8400" r="0.3200" fill="white"/>
+<circle cx="40.5000" cy="21.1600" r="0.3200" fill="white"/>
+<circle cx="47.5000" cy="19.8000" r="0.3200" fill="white"/>
+<circle cx="44.0000" cy="25.4800" r="0.3200" fill="white"/>
+<circle cx="40.5000" cy="33.2000" r="0.3200" fill="white"/>
+<circle cx="47.5000" cy="31.8400" r="0.3200" fill="white"/>
+<text x="44" y="40" font-size="3" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">IX</text>
+<rect x="38.8" y="45.5" width="10.4" height="21" fill="black"/>
+<circle cx="40.5000" cy="48.5000" r="1.3000" fill="white"/>
+<circle cx="47.5000" cy="48.5000" r="1.3000" fill="white"/>
+<circle cx="40.5000" cy="53.5000" r="1.3000" fill="white"/>
+<circle cx="47.5000" cy="53.5000" r="1.3000" fill="white"/>
+<circle cx="44.0000" cy="58.5000" r="1.3000" fill="white"/>
+<circle cx="40.5000" cy="63.5000" r="1.3000" fill="white"/>
+<circle cx="47.5000" cy="63.5000" r="1.3000" fill="white"/>
+<rect x="64.8" y="13.5" width="10.4" height="21" fill="black"/>
+<circle cx="70.0000" cy="16.2400" r="0.1650" fill="white"/>
+<circle cx="66.5000" cy="22.8000" r="0.1650" fill="white"/>
+<circle cx="73.5000" cy="22.8000" r="0.1650" fill="white"/>
+<circle cx="70.0000" cy="27.8000" r="0.1650" fill="white"/>
+<circle cx="66.5000" cy="31.2400" r="0.1650" fill="white"/>
+<circle cx="73.5000" cy="31.2400" r="0.1650" fill="white"/>
+<text x="70" y="40" font-size="3" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">XV</text>
+<rect x="64.8" y="45.5" width="10.4" height="21" fill="black"/>
+<circle cx="70.0000" cy="48.5000" r="1.3000" fill="white"/>
+<circle cx="66.5000" cy="53.5000" r="1.3000" fill="white"/>
+<circle cx="73.5000" cy="53.5000" r="1.3000" fill="white"/>
+<circle cx="70.0000" cy="58.5000" r="1.3000" fill="white"/>
+<circle cx="66.5000" cy="63.5000" r="1.3000" fill="white"/>
+<circle cx="73.5000" cy="63.5000" r="1.3000" fill="white"/>
+<rect x="90.8" y="13.5" width="10.4" height="21" fill="black"/>
+<circle cx="96.0000" cy="16.2400" r="0.1650" fill="white"/>
+<circle cx="96.0000" cy="23.0075" r="0.2100" fill="white"/>
+<circle cx="92.5000" cy="28.3425" r="0.2100" fill="white"/>
+<circle cx="99.5000" cy="27.6725" r="0.2100" fill="white"/>
+<circle cx="92.5000" cy="31.3325" r="0.2100" fill="white"/>
+<circle cx="99.5000" cy="30.6625" r="0.2100" fill="white"/>
+<text x="96" y="40" font-size="3" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">XVI</text>
+<rect x="90.8" y="45.5" width="10.4" height="21" fill="black"/>
+<circle cx="96.0000" cy="48.5000" r="1.3000" fill="white"/>
+<circle cx="96.0000" cy="53.5000" r="1.3000" fill="white"/>
+<circle cx="92.5000" cy="58.5000" r="1.3000" fill="white"/>
+<circle cx="99.5000" cy="58.5000" r="1.3000" fill="white"/>
+<circle cx="92.5000" cy="63.5000" r="1.3000" fill="white"/>
+<circle cx="99.5000" cy="63.5000" r="1.3000" fill="white"/>
+<rect x="117.6" y="17.4" width="8.8" height="13.2" fill="black"/>
+<circle cx="122.0000" cy="20.5500" r="0.4700" fill="white"/>
+<circle cx="120.0944" cy="23.1293" r="0.4700" fill="white"/>
+<circle cx="123.9056" cy="23.1293" r="0.4700" fill="white"/>
+<circle cx="122.0000" cy="24.7500" r="0.4700" fill="white"/>
+<circle cx="119.5644" cy="27.2957" r="0.4700" fill="white"/>
+<circle cx="124.4356" cy="27.2957" r="0.4700" fill="white"/>
+<text x="122" y="40" font-size="3" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">A+B</text>
+<rect x="117.6" y="49.4" width="8.8" height="13.2" fill="black"/>
+<circle cx="122.0000" cy="51.9500" r="0.5800" fill="white"/>
+<circle cx="119.5000" cy="54.5340" r="0.9400" fill="white"/>
+<circle cx="124.5000" cy="54.5340" r="0.9400" fill="white"/>
+<circle cx="122.0000" cy="57.3500" r="0.8200" fill="white"/>
+<circle cx="119.5000" cy="59.8900" r="0.9400" fill="white"/>
+<circle cx="124.5000" cy="59.8900" r="0.9400" fill="white"/>
+<path d="M20 74h100m-100 -2v4m100 -4v4" stroke="black" stroke-width=".2"/>
+<text x="70" y="81" font-size="3" fill="black" text-anchor="middle" font-family="Microsoft YaHei,sans-serif">100 mm</text>
+</svg>
